@@ -19,14 +19,16 @@ Here are the sub commands (/dc):
 ### Command /Cash & /acash
 
 Here are the sub commands (/cash & /acash):
-- _top_ - Look out for the top/richest players.
-- _set_ (Player) (Amount) - Change the specific person's cash
-- _remove_ (Player) (Amount) - Remove the person's cash
-- _add_ (Player) (Amount) - Increases the person's cash.
-
+- _top_ - Look out for the top/richest players. (cash.top & accash.top)
+- _set_ (Player) (Amount) - Change the specific person's cash (cash.admin & accash.admin)
+- _remove_ (Player) (Amount) - Remove the person's cash (cash.admin & accash.admin)
+- _add_ (Player) (Amount) - Increases the person's cash. (cash.admin & accash.admin)
+- To Check cash: cash.check & cash.check.others or accash.check & accash.check.others
 ### Command /Redeem
 **How to Use:**
 Simply use _/redeem (CODE)_ to redeem. If the code is invalid, redeem is cancelled.
+Requires Permission: _donatecraft.redeem_
+
 
 ### Command /store
 This will open the gui called "Main". So you better don't delete this one.
