@@ -9,6 +9,7 @@ Actions are used in actions.yml, these are executed when items are clicked, ther
 * **%ACBR**[Action bar msg] - Shows a message in action bar. Example: **_"%ACBR&aPurchase succeed!"_**
 * **%PCMD**[Command] - executes a command as the player. Example: **_"%PCMDspawn"_**
 * **%ITEM**[MATERIAL]-[DAMAGE]-[AMOUNT] - Gives the clicker an item. Example: **_"%ITEMSTONE-0-64"_**
+* **%CONS**<Cmd> - Executes a console command. You don't actually have to do this because by default you could simply do empty action "say a" and that would execute the console command. 
 
 These are the variable placeholders you can use:
 * $p - Shows player name. You can also use this in actions. Example: **_"%BCST&a[Purchase] &7Thanks &f$p &7for purchasing a VIP rank at the store!"_**
