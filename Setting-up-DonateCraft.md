@@ -21,7 +21,7 @@ Let's start with the Actions.yml,
 action is something that will be executed once a person bought the item. 
 
 # Example: Classic ranks
-`Actions:
+```Actions:
    VIPACTION: # Action Name
    - "%CGUI" # Close gui
    - "%BCST&e&l[!] &6Thank you &e$p &6for buying VIP!" # Announces that player bought the vip
@@ -29,11 +29,11 @@ action is something that will be executed once a person bought the item.
    - "eco give $p 1000" # Give them money
    - "%TITL&a&lPurchase Complete-&f&l VIP &a&lpurchased." # Show them a title they bought vip.
 
-`
+```
 
 Now that is the action that will be executed when they bought vip,
 all you have to do is to have an item which allows them to buy the vip.
-`
+```
 Items:
   BUYVIP:
     ITEM_NAME: "&a&m--&a&l Purchase VIP&a&m--" # item name
@@ -50,10 +50,10 @@ Items:
     COST: 25000 # Cost of item (In cash, not money)
     DISCOUNT: 0 # (Discount in percentage, eg: 20 is 20% discount)
     ACTION: "VIPACTION" # Action that will be executed when they bought the item, this case, VIPACTION, the one we had set up.
-`
+```
 
 You have your action, and your item. Now you need to have it in the gui.
-`
+```
 GUI:
   Main: # This is the main gui, never erase this one.
     Size: 36
@@ -62,7 +62,7 @@ GUI:
        0: "NEUTRAL"
        1: "BUYVIP" # Our vip item. 
        2: "NEUTRAL"
-`
+```
 
 There you go, now your item will appear in the main store!
 
