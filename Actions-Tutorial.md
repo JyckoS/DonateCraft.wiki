@@ -1,14 +1,14 @@
 Actions are used in actions.yml, these are executed when items are clicked, there are a few action placeholders that you might need:
-* %CGUI - Close gui
-* %CANC - Cancel
-* %OGUI<NAME> - Opens a specific gui. Example: **_"%OGUIMain"_**
-* %BCST<Msg> - Broadcasts a plain message with no prefix. Color codes supported. Example: **_"%BCST&e&lThanks!"_**
-* %MSGS<Msg> - Send message to the clicker, color codes supported. **_"%MSGS&eThanks bruh"_**
-* %SNDS<SOUND>-<VOLUME>-<PITCH> - Plays a sound to the clicker. Example: **_"%SNDSBLOCK_NOTE_PLING-2.0-1.0"_**
-* %TITL<Title>-<Subtitle> - Shows a title to the clicker. Example: **_"%TITL&aThanks-&b&lALOT"_**
-* %ACBR<Action bar msg> - Shows a message in action bar. Example: **_"%ACBR&aPurchase succeed!"_**
-* %PCMD<Command> - executes a command as the player. Example: **_"%PCMDspawn"_**
-* %ITEM<MATERIAL>-<DAMAGE>-<AMOUNT>** - Gives the clicker an item. Example: **_"%ITEMSTONE-0-64"_**
+* **%CGUI** - Close gui
+* **%CANC** - Cancel
+* **%OGUI**[NAME] - Opens a specific gui. Example: **_"%OGUIMain"_**
+* **%BCST**[Msg] - Broadcasts a plain message with no prefix. Color codes supported. Example: **_"%BCST&e&lThanks!"_**
+* **%MSGS**[Msg] - Send message to the clicker, color codes supported. **_"%MSGS&eThanks bruh"_**
+* **%SNDS**[SOUND]-[VOLUME]-[PITCH] - Plays a sound to the clicker. Example: **_"%SNDSBLOCK_NOTE_PLING-2.0-1.0"_**
+* **%TITL**[Title]-[Subtitle] - Shows a title to the clicker. Example: **_"%TITL&aThanks-&b&lALOT"_**
+* **%ACBR**[Action bar msg] - Shows a message in action bar. Example: **_"%ACBR&aPurchase succeed!"_**
+* **%PCMD**[Command] - executes a command as the player. Example: **_"%PCMDspawn"_**
+* **%ITEM**[MATERIAL]-[DAMAGE]-[AMOUNT] - Gives the clicker an item. Example: **_"%ITEMSTONE-0-64"_**
 
 These are the variable placeholders you can use:
 * $p - Shows player name. You can also use this in actions. Example: **_"%BCST&a[Purchase] &7Thanks &f$p &7for purchasing a VIP rank at the store!"_**
