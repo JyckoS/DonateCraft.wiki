@@ -2,3 +2,6 @@ Welcome to the DonateCraft wiki!
 
 This is where most Information about DonateCraft is stored.
 
+## [Action Tutorial](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial)
+## [Commands & Permissions](https://github.com/JyckoS/DonateCraft/wiki/Commands-&-Permissions)
+## [Setting it up](https://github.com/JyckoS/DonateCraft/wiki/Setting-up-DonateCraft)
