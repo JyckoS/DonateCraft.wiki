@@ -15,6 +15,8 @@ Here are the sub commands (/dc):
 - _discount_ **AMOUNT** - Put the discount in number. Automatically applies discount to ALL purchase after.
 - _reload_ - You know what this do. Reloads all the files, items, gui, config, everything.
 - _updates_ - Check for any available updates.
+- editor - Create new value of your actions/items/guis.
+- modify - Modify the value of your actions/items/guis.
 
 ### Command /Cash & /acash
 
