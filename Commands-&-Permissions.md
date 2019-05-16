@@ -17,6 +17,7 @@ Here are the sub commands (/dc):
 - _updates_ - Check for any available updates.
 - editor - Create new value of your actions/items/guis.
 - modify - Modify the value of your actions/items/guis.
+- socketstatus - Checks your server socket's status. Special for this command, it requires the perm: "**dc.socketstatus**"
 
 ### Command /Cash & /acash
 
