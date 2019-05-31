@@ -26,6 +26,7 @@ Here are the sub commands (/cash & /acash):
 - _set_ (Player) (Amount) - Change the specific person's cash (cash.admin & accash.admin)
 - _remove_ (Player) (Amount) - Remove the person's cash (cash.admin & accash.admin)
 - _add_ (Player) (Amount) - Increases the person's cash. (cash.admin & accash.admin)
+- _pay_ (Player) (Amount) - Give a person some cash with your own cash. (cash.pay)
 - To Check cash: cash.check & cash.check.others or accash.check & accash.check.others
 ### Command /Redeem
 **How to Use:**
