@@ -6,6 +6,7 @@ This is the command you don't want your player to touch.
 The permission you need is only 1 to access EVERYTHING in the subcommands,
 it's **donatecraft.admin**.
 Here are the sub commands (/dc):
+- _createcodefor_ (PLAYER) (CODE) (AMOUNT) - Creates a code and runs a few commands for the player.
 - _open_ (GUI) - Opens the GUI anonymously.
 - _createcode_ (CODE) - Can be anything.
 - _actions_ (ACTION) - See the raw commands/actions of the specific Action.
