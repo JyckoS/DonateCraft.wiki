@@ -1,12 +1,12 @@
 Quick Jump Buttons:
-* actions.yml
-* aliases.yml
-* config.yml
-* denyitems.yml
-* gui.yml
-* items.yml
-* lang.yml
-* socket.yml
+* [actions.yml](https://github.com/JyckoS/DonateCraft/wiki/Default-Files#actionsyml)
+* [aliases.yml](https://github.com/JyckoS/DonateCraft/wiki/Default-Files#aliasesyml)
+* [config.yml](https://github.com/JyckoS/DonateCraft/wiki/Default-Files#configyml)
+* [denyitems.yml](https://github.com/JyckoS/DonateCraft/wiki/Default-Files#denyitemsyml)
+* [gui.yml](https://github.com/JyckoS/DonateCraft/wiki/Default-Files#guiyml)
+* [items.yml](https://github.com/JyckoS/DonateCraft/wiki/Default-Files#itemsyml)
+* [lang.yml](https://github.com/JyckoS/DonateCraft/wiki/Default-Files#langyml)
+* [socket.yml](https://github.com/JyckoS/DonateCraft/wiki/Default-Files#socketyml)
 
 ## Actions.yml
 ```YAML
