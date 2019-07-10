@@ -1,4 +1,12 @@
-
+Quick Jump Buttons:
+* actions.yml
+* aliases.yml
+* config.yml
+* denyitems.yml
+* gui.yml
+* items.yml
+* lang.yml
+* socket.yml
 
 ## Actions.yml
 ```YAML
