@@ -50,7 +50,6 @@ Items:
     - "&7Trade your cash into "
     - "&7a &a$10000. "
     MATERIAL: EMERALD
-    HEAD: "7e285c5c85599437ac42e27f4921c805aed1dc5774f952a27ea7e8c9abe6e"
     BLACKLISTED_PERM: "purchased.vip"
     REQUIRED_PERM: "buy.vip"
     DURABILITY: 0
