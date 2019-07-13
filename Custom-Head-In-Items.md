@@ -8,6 +8,7 @@ Let's say I want to create a **Doge Head** ![](https://minecraft-heads.com/media
 Come to this link: [https://minecraft-heads.com/custom-heads/animals/30031-doge](https://minecraft-heads.com/custom-heads/animals/30031-doge)
 
 Scroll down and take the **Minecraft-URL** section of it. 
+![](https://i.imgur.com/ciVmv5w.png)
 
 This is your typical items.yml
 ```YAML
