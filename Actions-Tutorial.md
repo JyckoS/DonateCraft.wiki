@@ -32,4 +32,4 @@ Example:
 
 ```DELAY_300:%OGUIMain``` Basically that will open them a GUI after 300 ticks, which is 15 seconds.
 
-```DELAY_20:%CONSsay 1 second later..``` Basically that will open them a GUI after 300 ticks, which is 15 seconds.
+```DELAY_20:%CONSsay 1 second later..``` Execute command 'say 1 second later...' after 1 second.
