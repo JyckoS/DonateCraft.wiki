@@ -1,3 +1,6 @@
+
+
+## Action Prefixes
 Actions are used in actions.yml, these are executed when items are clicked, there are a few action placeholders that you might need:
 * **%CGUI** - Close gui
 * **%CANC** - Cancel
@@ -11,7 +14,18 @@ Actions are used in actions.yml, these are executed when items are clicked, ther
 * **%ITEM**[MATERIAL]-[DAMAGE]-[AMOUNT] - Gives the clicker an item. Example: **_"%ITEMSTONE-0-64"_**
 * **%CONS**<Cmd> - Executes a console command. You don't actually have to do this because by default you could simply do empty action "say a" and that would execute the console command. 
 
+## Placeholders
 These are the variable placeholders you can use:
 * $p - Shows player name. You can also use this in actions. Example: **_"%BCST&a[Purchase] &7Thanks &f$p &7for purchasing a VIP rank at the store!"_**
 * $cash - Shows player cash.
 * $acash - Shows player accumulated cash.
+
+## Using Delays
+
+**PROTIP:** 1 Second = 20 ticks
+Delay Format:
+```DELAY_<ticks>:<action>```
+
+Example:
+```DELAY_300:%OGUIMain``` Basically that will open them a GUI after 300 ticks, which is 15 seconds.
+```DELAY_20:%CONSsay 1 second later..``` Basically that will open them a GUI after 300 ticks, which is 15 seconds.
