@@ -23,9 +23,13 @@ These are the variable placeholders you can use:
 ## Using Delays
 
 **PROTIP:** 1 Second = 20 ticks
+
 Delay Format:
+
 ```DELAY_<ticks>:<action>```
 
 Example:
+
 ```DELAY_300:%OGUIMain``` Basically that will open them a GUI after 300 ticks, which is 15 seconds.
+
 ```DELAY_20:%CONSsay 1 second later..``` Basically that will open them a GUI after 300 ticks, which is 15 seconds.
