@@ -3,9 +3,15 @@ Welcome to the DonateCraft wiki!
 This is where most Information about DonateCraft is stored.
 
 ## [Action Tutorial](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial)
+* [Prefixes](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial#action-prefixes)
+* [Default Placeholders](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial#placeholders)
+* [Using Delays](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial#using-delays)
+* [Action for All](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial#action-for-all)
+
 ## [Commands & Permissions](https://github.com/JyckoS/DonateCraft/wiki/Commands-&-Permissions)
 ## [Custom Heads in Items](https://github.com/JyckoS/DonateCraft/wiki/Custom-Head-In-Items)
 ## [Default Files](https://github.com/JyckoS/DonateCraft/wiki/Default-Files)
 ## [PlaceholderAPI's placeholders](https://github.com/JyckoS/DonateCraft/wiki/PlaceholderAPI's-Placeholders)
+* [Installing DC's Expansion](https://github.com/JyckoS/DonateCraft/wiki/PlaceholderAPI's-Placeholders#installing-the-expansion)
 ## [Setting it up](https://github.com/JyckoS/DonateCraft/wiki/Setting-up-DonateCraft)
 ## [Setting up the SocketServer](https://github.com/JyckoS/DonateCraft/wiki/Setting-up-a-SocketServer)
