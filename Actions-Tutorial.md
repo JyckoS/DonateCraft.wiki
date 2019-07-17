@@ -23,6 +23,7 @@ These are the variable placeholders you can use:
 ## Using Delays
 
 **PROTIP:** 1 Second = 20 ticks
+
 **PROTIP:** Delays always come after '[ALL]' tag (If you have one).
 
 Delay Format:
@@ -44,3 +45,4 @@ Action Format:
 
 Example:
 ```[ALL]DELAY_20:%TITL&a&lWassup-&c&lDude``` Broadcasts a Title after 1 second.
+```[ALL]%PCMDspawn``` Executes command /spawn from everyone.
