@@ -17,6 +17,7 @@ Actions are used in actions.yml, these are executed when items are clicked, ther
 ## Placeholders
 These are the variable placeholders you can use:
 * $p - Shows player name. You can also use this in actions. Example: **_"%BCST&a[Purchase] &7Thanks &f$p &7for purchasing a VIP rank at the store!"_**
+* $buyer - Shows buyer name. Specifically useful when using on an ALL-Executed Action. 
 * $cash - Shows player cash.
 * $acash - Shows player accumulated cash.
 
