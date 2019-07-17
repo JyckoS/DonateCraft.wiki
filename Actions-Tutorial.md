@@ -45,4 +45,5 @@ Action Format:
 
 Example:
 ```[ALL]DELAY_20:%TITL&a&lWassup-&c&lDude``` Broadcasts a Title after 1 second.
+
 ```[ALL]%PCMDspawn``` Executes command /spawn from everyone.
