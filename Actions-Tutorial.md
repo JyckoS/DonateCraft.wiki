@@ -36,6 +36,7 @@ Prefixes:
 
 - "%LINK <Action>" # Executes an action for player. Highly useful for selling items in store on packages.
 # Example: "%LINK PACKAGE_1"
+
 - "%RAND <Action>/<Action>/<Action>.." # Randomly executes one of the action. Splits with: / Slash Symbol. 
 # Example: "%RAND %LINK PACKAGE_1/%LINK PACKAGE_2/%LINK FAILED/%LINK FAILED"
 
