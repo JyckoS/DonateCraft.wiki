@@ -6,7 +6,7 @@ Acceptable form: **YAML**
 ## Tutorial, Creating your First External File
 In the folder **externals** (_**plugins/DonateCraft/externals**_), create a new file called ```"<anyname>.yml"``` like ```"perks.yml"```.
 
-To create a GUI Section:
+To create a GUI Section (Optional):
 ```YAML
 GUI: #Create the main root section "GUI" (MUST)
   Ranks: # Add your GUI Key
@@ -16,7 +16,7 @@ GUI: #Create the main root section "GUI" (MUST)
        0: "YOURITEM" # Slot: <Item Key>
 ```
 
-To create an Item Section:
+To create an Item Section (Optional):
 ```YAML
 items: # Main item Section (MUST)
   youritemkeyhere: #Item Key
@@ -34,6 +34,7 @@ items: # Main item Section (MUST)
     action: <ACTION>
 ```
 
+To create an action section (Optional):
 ```YAML
 Actions: # Main section "Actions" (MUST)
   BUYPERK: #Your action key
