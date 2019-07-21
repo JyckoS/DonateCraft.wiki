@@ -2,34 +2,45 @@
 
 ## Action Prefixes
 Actions are used in actions.yml, these are executed when items are clicked, there are a few action placeholders that you might need:
-```
-* **%CGUI** - Close gui
+```YAML
+Prefixes:
+- "%CGUI" # Close gui
 
-* **%CANC** - Cancel
+- "%CANC" # Cancel
 
-* **%OGUI** [NAME] - Opens a specific gui. Example: **_"%OGUI Main"_**
+- "%OGUI <GUI Key>" # Opens a specific gui. 
+# Example: "%OGUI Main"
 
-* **%BCST** [Msg] - Broadcasts a plain message with no prefix. Color codes supported. Example: **_"%BCST &e&lThanks!"_**
+- "%BCST <Msg>" # Broadcasts a plain message with no prefix. Color codes supported. 
+# Example: "%BCST &e&lThanks!"
 
-* **%MSGS** [Msg] - Send message to the clicker, color codes supported. **_"%MSGS &eThanks bruh"_**
+- "%MSGS <Msg>" # Send message to the clicker, color codes supported. 
+# Example: "%MSGS &eThanks bruh"
 
-* **%SNDS** [SOUND]-[VOLUME]-[PITCH] - Plays a sound to the clicker. Example: **_"%SNDS BLOCK_NOTE_PLING-2.0-1.0"_**
+- "%SNDS <SOUND>-<VOL>-<PITCH>" # Plays a sound to the clicker. 
+# Example: "%SNDS BLOCK_NOTE_PLING-2.0-1.0"
 
-* **%TITL** [Title]-[Subtitle] - Shows a title to the clicker. Example: **_"%TITL &aThanks-&b&lALOT"_**
+- "%TITL <Title>-<SubTitle>" #  - Shows a title to the clicker. 
+# Example: "%TITL &aThanks-&b&lALOT"
 
-* **%ACBR** [Action bar msg] - Shows a message in action bar. Example: **_"%ACBR &aPurchase succeed!"_**
+- "%ACBR <Msg>" # Shows a message in action bar. 
+# Example: "%ACBR &aPurchase succeed!"
 
-* **%PCMD** [Command] - executes a command as the player. Example: **_"%PCMD spawn"_**
+- "%PCMD <Command>" # [Command] - executes a command as the player. 
+# Example: "%PCMD spawn"
 
-* **%ITEM** [MATERIAL]-[DAMAGE]-[AMOUNT] - Gives the clicker an item. Example: **_"%ITEM STONE-0-64"_**
+- "%ITEM <MATERIAL>-<DAMAGE>-<AMOUNT>" # [MATERIAL]-[DAMAGE]-[AMOUNT] - Gives the clicker an item. 
+# Example: "%ITEM STONE-0-64"
 
-* **%CONS** [Cmd] - Executes a console command. You don't actually have to do this because by default you could simply do empty action "say a" and that would execute the console command. 
+- "%CONS <Command>" # Executes a console command. You don't actually have to do this because by default you could simply do empty action "say a" and that would execute the console command. 
 
-* **%LINK** [Action] - Executes an action for player. Highly useful for selling items in store on packages.
+- "%LINK <Action>" # Executes an action for player. Highly useful for selling items in store on packages.
+# Example: "%LINK PACKAGE_1"
+- "%RAND <Action>/<Action>/<Action>.." # Randomly executes one of the action. Splits with: / Slash Symbol. 
+# Example: "%RAND %LINK PACKAGE_1/%LINK PACKAGE_2/%LINK FAILED/%LINK FAILED"
 
-* **%RAND** [Action]/[Action]... - Randomly executes one of the action. Splits with: **/** Slash Symbol. For example: **_"%RAND %LINK PACKAGE_1/%LINK PACKAGE_2/%LINK FAILED/%LINK FAILED"_**
-
-* **%GBCS** [Msg] - (BungeeCord only) Globally Broadcast a Message to all online servers.
+- "%GBCS <Msg>" #(BungeeCord only) Globally Broadcast a Message to all online servers.
+# Example: "%GBCS $buyer bought something"
 ```
 
 ## Placeholders
