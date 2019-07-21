@@ -4,7 +4,7 @@ External Files are located at the folder **plugins/DonateCraft/externals**
 Acceptable form: **YAML**
 
 ## Tutorial, Creating your First External File
-In the folder **externals** (_**plugins/DonateCraft/externals**_), create a new file called "<anyname>.yml" like "perks.yml".
+In the folder **externals** (_**plugins/DonateCraft/externals**_), create a new file called ```"<anyname>.yml"``` like ```"perks.yml"```.
 
 To create a GUI Section:
 ```YAML
