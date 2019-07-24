@@ -83,4 +83,4 @@ GUI:
 There you go, now your item will appear in the main store!
 
 If you do need assistance in setting them up, please do hop on my discord:
-[Here](https://discordapp.com/invite/WxDHM6y)
+[Here](https://discord.gg/QtKCW34)
