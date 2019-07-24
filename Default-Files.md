@@ -276,198 +276,193 @@ GUI:
 
 ## Items.yml
 ```YAML
-Items:
-  BUYVIP:
-    ITEM_NAME: "&a&m--&a&l Purchase VIP&a&m--"
-    ITEM_LORE:
-    - "  "
-    - "&6&lCost: &e%p% Cash"
-    - "  "
-    ITEM_LORE_DISCOUNT:
-    - "  "
-    - "&6&lCost: &e%p% Cash &7(From &8&m%d%&7)"
-    - "  "
-    MATERIAL: EMERALD
-    BLACKLISTED_PERM: "purchased.vip"
-    REQUIRED_PERM: "buy.vip"
-    DURABILITY: 0
-    COST: 25000
-    DISCOUNT: 10.5
-    ACTION: "VIPACTION"
-  BUYMVIP:
-    ITEM_NAME: "&1&m--&b&l Purchase MVIP&1&m--"
-    ITEM_LORE:
-    - "  "
-    - "&6&lCost: &e50000 Cash"
-    - "  "
-    MATERIAL: DIAMOND
-    BLACKLISTED_PERM: "purchased.mvip"
-    REQUIRED_PERM: "buy.mvip"
-    DURABILITY: 0
-    DISCOUNT: 10.5
-    COST: 50000
-    ACTION: "MVIPACTION"
+items:
+  YOUR_ITEM:
+    name: "name" # Must
+    lore: # Must
+    - ""
+    discount_lore: # Optional, lore used when item is in discount.
+    - ""
+    material: WHITE_WOOL # Must
+    damage: 0 # Optional, item damage, also called durability.
+    enchanted: false #Optional, whether item will be enchanted or not.
+    default_stock: 1 # Optional, amount of item stocks.
+    req_perm: "required.permission" # Optional, required permission to buy the specific item.
+    blacklisted_perm: "blacklisted.permission" # Optional, unallowed permission.
+    head: "" # Optional, texture for minecraft head.
+    cost: 10 # Must, 0 for no price.
+    action: MVIPACTION # Must, executes the action when item is bought.
+  BUYMVIP: 
+    name: '&1&m--&b&l Purchase MVIP&1&m--' 
+    lore:
+    - '  '
+    - '&7Get the &b&lMVIP &7rank!'
+    - '&67It's &bAMAZING'
+    discount_lore: # Optional, add different lore when item is in discount. 
+    - '&e&l- ON DISCOUNT -'
+    - " "
+    - '&7Get the &b&lMVIP &7rank!'
+    - '&67It's &bAMAZING'
+    material: DIAMOND
+    cost: 50000
+    action: MVIPACTION
   BUYRANK:
-    ITEM_NAME: "&6&m  &6&l Purchase &f<Your Rank Here>&6&m  "
-    ITEM_LORE:
-    - "  "
-    - "&6&lCost: &e<Your Price Here> Cash"
-    - "  "
-    MATERIAL: STRING
-    BLACKLISTED_PERM: "purchased.rankname"
-    REQUIRED_PERM: "buy.rankname"
-    DURABILITY: 0
-    COST: 100
-    ACTION: "NOTHING"
+    name: '&6&m  &6&l Purchase &f<Your Rank Here>&6&m  '
+    lore:
+    - '  '
+    - '&7Buy the rank <rank> here!'
+    - '&7Quick, it won't last forever!'
+    material: COAL
+    cost: 100
+    action: NOTHING
   BUYPERK1:
-    ITEM_NAME: "&e&lBuy Perk: &f<Your Perk Name Here>"
-    ITEM_LORE:
-    - "  "
-    - "&6&lCost: &e<Price Here> Cash"
-    - "  "
-    MATERIAL: REDSTONE
-    BLACKLISTED_PERM: "purchased.specificperk"
-    REQUIRED_PERM: "buy.specificperk"
-    DURABILITY: 0
-    COST: 100
-    ACTION: "NOTHING"
+    name: '&e&lBuy Perk: &f<Your Perk Name Here>'
+    lore:
+    - '  '
+    - '&6&lCost: &e<Price Here> Cash'
+    - '  '
+    material: REDSTONE
+    cost: 100
+    discount: 0
+    action: NOTHING
   BUYPERK_RABBIT:
-    ITEM_NAME: "&e&lBuy Perk: &aRabbit &7(Permanent)"
-    ITEM_LORE:
-    - "&eThis will grant you  "
-    - "&ethe potion effect: &fJump Boost  "
-    - "  "
-    - "&6&lCost: &e5000 Cash"
-    - "  "
-    DEFAULT_STOCK: 0
-    MATERIAL: GOLDEN_CARROT
-    BLACKLISTED_PERM: "purchased.rabbit"
-    REQUIRED_PERM: "buyperk.rabbit"
-    DURABILITY: 0
-    COST: 5000
-    ACTION: "BUYPERK_RABBIT"
+    name: '&e&lBuy Perk: &aRabbit &7(Permanent)'
+    lore:
+    - '&eThis will grant you  '
+    - '&ethe potion effect: &fJump Boost  '
+    - '  '
+    - '&6&lCost: &e5000 Cash'
+    - '  '
+    material: GOLDEN_CARROT
+    damage: 0
+    blacklisted_perm: purchased.rabbit
+    req_perm: buyperk.rabbit
+    default_stock: '5'
+    cost: 5000
+    discount: 0
+    action: BUYPERK_RABBIT
   BUYPERK_BFLY:
-    ITEM_NAME: "&e&lBuy Perk: &dButterfly &7(Permanent)"
-    ITEM_LORE:
-    - "&eThis will grant you  "
-    - "&ethe permission to: &f/Fly  "
-    - "  "
-    - "&6&lCost: &e15000 Cash"
-    - "  "
-    MATERIAL: ELYTRA
-    BLACKLISTED_PERM: "purchased.rabbit"
-    REQUIRED_PERM: "buyperk.rabbit"
-    DURABILITY: 0
-    COST: 15000
-    ACTION: "BUYPERK_BUTTERFLY"
+    name: '&e&lBuy Perk: &dButterfly &7(Permanent)'
+    lore:
+    - '&eThis will grant you  '
+    - '&ethe permission to: &f/Fly  '
+    - '  '
+    - '&6&lCost: &e15000 Cash'
+    - '  '
+    discount_lore: []
+    material: ELYTRA
+    damage: 0
+    blacklisted_perm: purchased.rabbit
+    req_perm: buyperk.rabbit
+    cost: 15000
+    discount: 0
+    action: BUYPERK_BUTTERFLY
   NEUTRAL:
-    ITEM_NAME: "&a  "
-    ITEM_LORE:
-    - "  "
-    - " &e&lDonation Store "
-    - "  "
-    MATERIAL: STAINED_GLASS_PANE
-    BLACKLISTED_PERM: "none"
-    REQUIRED_PERM: "none"
-    DURABILITY: 15
-    COST: 0
-    ACTION: "NOTHING"
+    name: '&a  '
+    lore:
+    - '  '
+    - ' &e&lDonation Store '
+    - '  '
+    discount_lore: []
+    material: STAINED_GLASS_PANE
+    damage: 15
+    cost: 0
+    discount: 0
+    action: NOTHING
   NEUTRALP:
-    ITEM_NAME: "&a  "
-    ITEM_LORE:
-    - "  "
-    - " &b&l Perk Store "
-    - "  "
-    MATERIAL: STAINED_GLASS_PANE
-    BLACKLISTED_PERM: "none"
-    REQUIRED_PERM: "none"
-    DURABILITY: 10
-    COST: 0
-    ACTION: "NOTHING"
+    name: '&a  '
+    lore:
+    - '  '
+    - ' &b&l Perk Store '
+    - '  '
+    discount_lore: []
+    material: STAINED_GLASS_PANE
+    damage: 10
+    cost: 0
+    discount: 0
+    action: NOTHING
   NEUTRALRANK:
-    ITEM_NAME: "  "
-    ITEM_LORE:
-    - "  "
-    - " &7 Purchase your rank! "
-    - "  "
-    MATERIAL: STAINED_GLASS_PANE
-    BLACKLISTED_PERM: "none"
-    REQUIRED_PERM: "none"
-    DURABILITY: 9
-    COST: 0
-    ACTION: "NOTHING"
+    name: '  '
+    lore:
+    - '  '
+    - ' &7 Purchase your rank! '
+    - '  '
+    discount_lore: []
+    material: STAINED_GLASS_PANE
+    damage: 9
+    cost: 0
+    discount: 0
+    action: NOTHING
   NEUTRAL2:
-    ITEM_NAME: "&a  "
-    ITEM_LORE:
-    - "  "
-    - " &d&lRank Store "
-    - "  "
-    MATERIAL: STAINED_GLASS_PANE
-    BLACKLISTED_PERM: "none"
-    REQUIRED_PERM: "none"
-    DURABILITY: 1
-    COST: 0
-    ACTION: "NOTHING"
+    name: '&a  '
+    lore:
+    - '  '
+    - ' &d&lRank Store '
+    - '  '
+    discount_lore: []
+    material: STAINED_GLASS_PANE
+    damage: 1
+    cost: 0
+    discount: 0
+    action: NOTHING
   NEUTRAL3:
-    ITEM_NAME: "&a  "
-    ITEM_LORE:
-    - "  "
-    - " &e*Please confirm your purchase* "
-    - "  "
-    MATERIAL: STAINED_GLASS_PANE
-    BLACKLISTED_PERM: "none"
-    REQUIRED_PERM: "none"
-    DURABILITY: 15
-    COST: 0
-    ACTION: "NOTHING"
+    name: '&a  '
+    lore:
+    - '  '
+    - ' &e*Please confirm your purchase* '
+    - '  '
+    discount_lore: []
+    material: STAINED_GLASS_PANE
+    damage: 15
+    cost: 0
+    discount: 0
+    action: NOTHING
   GOTO_RANK:
-    ITEM_NAME: "&e&l&m       &e&l> &6&lRanks"
-    ITEM_LORE:
-    - "  "
-    - " &e&lVisit Rank Store "
-    - "  "
-    MATERIAL: GOLD_BLOCK
-    BLACKLISTED_PERM: "none"
-    REQUIRED_PERM: "none"
-    DURABILITY: 0
-    COST: 0
-    ACTION: "OPEN_RANK"
+    name: '&e&l&m       &e&l> &6&lRanks'
+    lore:
+    - '  '
+    - ' &e&lVisit Rank Store '
+    - '  '
+    material: GOLD_BLOCK
+    damage: 0
+    cost: 0
+    discount: 0
+    action: OPEN_RANK
   GOTO_PERK:
-    ITEM_NAME: "&c&l&m       &c&l> &4&lPerks  "
-    ITEM_LORE:
-    - "  "
-    - " &e&lVisit Rank Store "
-    - "  "
-    MATERIAL: REDSTONE
-    BLACKLISTED_PERM: "none"
-    REQUIRED_PERM: "none"
-    DURABILITY: 0
-    COST: 0
-    ACTION: "OPEN_PERK"
+    name: '&c&l&m       &c&l> &4&lPerks  '
+    lore:
+    - '  '
+    - ' &e&lVisit Rank Store '
+    - '  '
+    material: REDSTONE
+    damage: 0
+    cost: 0
+    discount: 0
+    action: OPEN_PERK
   GOTO_OTHER:
-    ITEM_NAME: "&9&l&m       &c&l> &b&lYour Shop Name here  "
-    ITEM_LORE:
-    - "  "
-    - " &e&lVisit <Your Shop> Store "
-    - "  "
-    MATERIAL: CHEST
-    BLACKLISTED_PERM: "none"
-    REQUIRED_PERM: "none"
-    DURABILITY: 0
-    COST: 0
-    ACTION: "NOTHING"
+    name: '&9&l&m       &c&l> &b&lYour Shop Name here  '
+    lore:
+    - '  '
+    - ' &e&lVisit <Your Shop> Store '
+    - '  '
+    material: CHEST
+    damage: 0
+    cost: 0
+    discount: 0
+    action: NOTHING
   BACK:
-    ITEM_NAME: "&a  "
-    ITEM_LORE:
-    - "  "
-    - " &7<&m  &r Back to Main Menu "
-    - "  "
-    MATERIAL: ARROW
-    BLACKLISTED_PERM: "this.unneccessary"
-    REQUIRED_PERM: "none"
-    DURABILITY: 0
-    COST: 0
-    ACTION: "OPEN_MAIN"
+    name: '&a  '
+    lore:
+    - '  '
+    - ' &7<&m  &r Back to Main Menu '
+    - '  '
+    material: ARROW
+    damage: 0
+    blacklisted_perm: this.unneccessary
+    req_perm: none
+    cost: 0
+    discount: 0
+    action: OPEN_MAIN
 ```
 
 ## lang.yml
