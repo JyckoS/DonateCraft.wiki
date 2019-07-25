@@ -18,20 +18,21 @@ GUI: #Create the main root section "GUI" (MUST)
 
 To create an Item Section (Optional):
 ```YAML
-items: # Main item Section (MUST)
-  youritemkeyhere: #Item Key
-    name: 'itemnamehere'
-    lore:
-    - '  '
-    discount_lore:
-    - ' '
-    material: <MATERIAL>
-    damage: 0
-    blacklisted_perm: <BPERM>
-    req_perm: <RPERM>
-    cost: <PRICE>
-    discount: <DISCOUNT>
-    action: <ACTION>
+  YOUR_ITEM:
+    name: "name" # Must
+    lore: # Must
+    - ""
+    discount_lore: # Optional, lore used when item is in discount.
+    - ""
+    material: <material> # Must
+    damage: 0 # Optional, item damage, also called durability.
+    enchanted: false #Optional, whether item will be enchanted or not.
+    default_stock: 1 # Optional, amount of item stocks.
+    req_perm: "required.permission" # Optional, required permission to buy the specific item.
+    blacklisted_perm: "blacklisted.permission" # Optional, unallowed permission.
+    head: "" # Optional, texture for minecraft head.
+    cost: 10 # Must, 0 for no price.
+    action: MVIPACTION # Must, executes the action when item is bought.
 ```
 
 To create an action section (Optional):
