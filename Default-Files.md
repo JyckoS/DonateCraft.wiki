@@ -297,7 +297,7 @@ items:
     lore:
     - '  '
     - '&7Get the &b&lMVIP &7rank!'
-    - '&67It's &bAMAZING'
+    - '&67Its &bAMAZING'
     discount_lore: # Optional, add different lore when item is in discount. 
     - '&e&l- ON DISCOUNT -'
     - " "
