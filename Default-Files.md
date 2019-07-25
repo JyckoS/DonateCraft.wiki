@@ -302,7 +302,7 @@ items:
     - '&e&l- ON DISCOUNT -'
     - " "
     - '&7Get the &b&lMVIP &7rank!'
-    - '&67It's &bAMAZING'
+    - '&67Its &bAMAZING'
     material: DIAMOND
     cost: 50000
     action: MVIPACTION
@@ -311,7 +311,7 @@ items:
     lore:
     - '  '
     - '&7Buy the rank <rank> here!'
-    - '&7Quick, it won't last forever!'
+    - '&7Quick, it wont last forever!'
     material: COAL
     cost: 100
     action: NOTHING
