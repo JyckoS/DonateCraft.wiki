@@ -22,6 +22,7 @@ This is where most Information about DonateCraft is stored.
 ## [Setting up the SocketServer](https://github.com/JyckoS/DonateCraft/wiki/Setting-up-a-SocketServer)
 
 ## [Using Tags](https://github.com/JyckoS/DonateCraft/wiki/Using-Tags)
+* [Why using tags](https://github.com/JyckoS/DonateCraft/wiki/Using-Tags#why-you-should-use-tags)
 * [Starting Off](https://github.com/JyckoS/DonateCraft/wiki/Using-Tags#starting-off)
 * [Adding/Removing Tags](https://github.com/JyckoS/DonateCraft/wiki/Using-Tags#addingremoving-tags-from-players)
 * [Implementing Tags](https://github.com/JyckoS/DonateCraft/wiki/Using-Tags#implementing-the-tags)
