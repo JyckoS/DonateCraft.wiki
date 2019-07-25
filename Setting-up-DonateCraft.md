@@ -62,7 +62,7 @@ items:
     - '&e&l- ON DISCOUNT -'
     - " "
     - '&7Get the &b&lVIP &7rank!'
-    - '&67It's &bAMAZING'
+    - '&67Its &bAMAZING'
     material: DIAMOND
     cost: 50000
     action: VIPACTION
