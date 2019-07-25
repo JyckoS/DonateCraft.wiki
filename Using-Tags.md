@@ -12,7 +12,7 @@ So it works simply like how you would check someone's permission.
 
 If the player has a specific tag, he may or may not use the item. As simple as that.
 
-## Adding/Removing Actions from Players
+## Adding/Removing Tags from Players
 In order for a player to have / not have a tag, you have to add him the tag.
 
 Either when he bought the item, or something else.
@@ -30,6 +30,9 @@ Actions:
 ```
 
 Now you know how to implement it in actions. Lastly, the items.
+
+## Implementing the tags
+The main reason why we're using tags is for the items.
 
 ```YAML
 items:
