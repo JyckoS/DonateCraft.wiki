@@ -14,46 +14,46 @@ This is your typical items.yml
 ```YAML
 Items:
   GOLD:
-    ITEM_NAME: "&6&lPouch Of Gold"
-    ITEM_LORE:
+    name: "&6&lPouch Of Gold"
+    lore;
     - "  "
     - "&7Trade your cash into "
     - "&7a &a$10000. "
-    ITEM_LORE_DISCOUNT:
+    discount_lore:
     - "  "
     - "&7Trade your cash into "
     - "&7a &a$10000. "
-    MATERIAL: EMERALD
-    BLACKLISTED_PERM: "purchased.vip"
-    REQUIRED_PERM: "buy.vip"
-    DURABILITY: 0
-    COST: 100
-    DISCOUNT: 0
-    ACTION: "BUYPOUCH"
+    material: EMERALD
+    blacklisted_perm: "purchased.vip"
+    req_perm: "buy.vip"
+    damage: 0
+    cost: 100
+    discount: 0
+    action: "BUYPOUCH"
 ```
 
 To add a custom texture, simply add this line:
-```HEAD: "<Put your minecraft-url here>"```
+```head: "<Put your minecraft-url here>"```
 
 So it looks something like this:
 ```YAML
 Items:
   GOLD:
-    HEAD: "55be644416f02822d98836975eff940c0e17fd5c2d49e402fef900e0f5c8f879"
-    ITEM_NAME: "&6&lPouch Of Gold"
-    ITEM_LORE:
+    head: "55be644416f02822d98836975eff940c0e17fd5c2d49e402fef900e0f5c8f879"
+    name: "&6&lPouch Of Gold"
+    lore:
     - "  "
     - "&7Trade your cash into "
     - "&7a &a$10000. "
-    ITEM_LORE_DISCOUNT:
+    discount_lore:
     - "  "
     - "&7Trade your cash into "
     - "&7a &a$10000. "
-    MATERIAL: EMERALD
-    BLACKLISTED_PERM: "purchased.vip"
-    REQUIRED_PERM: "buy.vip"
-    DURABILITY: 0
-    COST: 100
-    DISCOUNT: 0
-    ACTION: "BUYPOUCH"
+    material: EMERALD
+    blacklisted_perm: "purchased.vip"
+    req_perm: "buy.vip"
+    damage: 0
+    cost: 100
+    discount: 0
+    action: "BUYPOUCH"
 ```
