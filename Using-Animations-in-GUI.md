@@ -20,7 +20,7 @@ Animations uses colors. By default there are 8 pre-made colors:
 - SKY # Light Blue, Cyan, White
 ```
 If those colors doesn't fit your interest. You can **add you own colors** on the file **colors.yml**:
-```
+```YAML
 colors:
   gold: # New color, "gold" you can use this color now on your animation which consists of 3 items:
   - "ORANGE_STAINED_GLASS_PANE" # First 
