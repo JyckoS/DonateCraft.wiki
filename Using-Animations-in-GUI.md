@@ -7,6 +7,18 @@ Currently there are:
 - "DISSOLVE"
 ```
 
+## Colors
+Animations uses colors. By default there are 8 pre-made colors:
+```YAML
+- RED # Red, Orange, Yellow (3)
+- GREEN # Green, Lime, Lime (3)
+- BLUE # Blue, Light blue, Cyan (3)
+- BLACK # Black, Gray, White (3)
+- PURPLE # Purple, Magenta, Pink (3)
+- DARK # Gray, light gray, white
+- VIOLET # Blue, Purple, Magenta
+- SKY # Light Blue, Cyan, White
+```
 ## Usage
 In your animations.yml file or a file you would normally do this:
 ```YAML
