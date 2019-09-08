@@ -10,15 +10,28 @@ Currently there are:
 ## Colors
 Animations uses colors. By default there are 8 pre-made colors:
 ```YAML
-- RED # Red, Orange, Yellow (3)
-- GREEN # Green, Lime, Lime (3)
-- BLUE # Blue, Light blue, Cyan (3)
-- BLACK # Black, Gray, White (3)
-- PURPLE # Purple, Magenta, Pink (3)
+- RED # Red, Orange, Yellow 
+- GREEN # Green, Lime, Lime
+- BLUE # Blue, Light blue, Cyan 
+- BLACK # Black, Gray, White
+- PURPLE # Purple, Magenta, Pink 
 - DARK # Gray, light gray, white
 - VIOLET # Blue, Purple, Magenta
 - SKY # Light Blue, Cyan, White
 ```
+If those colors doesn't fit your interest. You can **add you own colors** on the file **colors.yml**:
+```
+colors:
+  gold: # New color, "gold" you can use this color now on your animation which consists of 3 items:
+  - "ORANGE_STAINED_GLASS_PANE" # First 
+  - "YELLOW_STAINED_GLASS_PANE" # Second
+  - "YELLOW_STAINED_GLASS_PANE" # Third, you HAVE TO USE 3 MATERIALS. Otherwise it won't work
+  rock:
+  - "STONE"
+  - "GRANITE"
+  - "BEDROCK" 
+```
+
 ## Usage
 In your animations.yml file or a file you would normally do this:
 ```YAML
