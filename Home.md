@@ -1,6 +1,7 @@
 Welcome to the DonateCraft wiki!
 
 This is where most Information about DonateCraft is stored.
+# [Using animations in GUIs](https://github.com/JyckoS/DonateCraft/wiki/Using-Animations-in-GUI)
 # [How DonateCraft works](https://github.com/JyckoS/DonateCraft/wiki/How-DonateCraft-basically-works%3F)
 
 ## [Action Tutorial](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial)
