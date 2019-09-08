@@ -13,6 +13,7 @@ In your animations.yml file or a file you would normally do this:
 animations: #Important
   youranimation_wave_blue: #ID
     type: WAVE
+    color: RED # Color of your animation
     start: 0 #Special data tag for Wave animation. Starts wave at specific slot of GUI. remove to set 0
 
 gui:
