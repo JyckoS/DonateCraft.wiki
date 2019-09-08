@@ -2,6 +2,10 @@ Welcome to the DonateCraft wiki!
 
 This is where most Information about DonateCraft is stored.
 # [Using animations in GUIs](https://github.com/JyckoS/DonateCraft/wiki/Using-Animations-in-GUI)
+* [Types of animations](https://github.com/JyckoS/DonateCraft/wiki/Using-Animations-in-GUI#types-of-animations)
+* [Colors explained](https://github.com/JyckoS/DonateCraft/wiki/Using-Animations-in-GUI#colors)
+* [Implementing animation](https://github.com/JyckoS/DonateCraft/wiki/Using-Animations-in-GUI#usage)
+
 # [How DonateCraft works](https://github.com/JyckoS/DonateCraft/wiki/How-DonateCraft-basically-works%3F)
 
 ## [Action Tutorial](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial)
