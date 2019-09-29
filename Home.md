@@ -19,6 +19,10 @@ This is where most Information about DonateCraft is stored.
 ## [Custom Heads in Items](https://github.com/JyckoS/DonateCraft/wiki/Custom-Head-In-Items)
 
 ## [Default Files](https://github.com/JyckoS/DonateCraft/wiki/Default-Files)
+## [Items Tutorials](https://github.com/JyckoS/DonateCraft/wiki/Items-Tutorial)
+* [What are items?](https://github.com/JyckoS/DonateCraft/wiki/Items-Tutorial#what-are-items)
+* [How to use them?](https://github.com/JyckoS/DonateCraft/wiki/Items-Tutorial#how-to-use-the-items)
+* [Available Item Tags](https://github.com/JyckoS/DonateCraft/wiki/Items-Tutorial#available-item-tags)
 
 ## [PlaceholderAPI's placeholders](https://github.com/JyckoS/DonateCraft/wiki/PlaceholderAPI's-Placeholders)
 * [Installing DC's Expansion](https://github.com/JyckoS/DonateCraft/wiki/PlaceholderAPI's-Placeholders#installing-the-expansion)
