@@ -19,7 +19,11 @@ GUI:
 ```YAML
 items:
   YOUR_ITEM:
-
+    icons: # Optional, list of materials the item will change into.
+    - "IRON_INGOT"
+    - "GOLD_INGOT"
+    - "DIAMOND"
+    icon_rate: 40 # Optional, how often your icons will change in ticks. 20 ticks = 1 second
     name: "name" # Must
 
     lore: # Must
