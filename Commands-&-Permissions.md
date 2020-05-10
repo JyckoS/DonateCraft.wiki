@@ -6,12 +6,14 @@ This is the command you don't want your player to touch.
 The permission you need is only 1 to access EVERYTHING in the subcommands,
 it's **donatecraft.admin**.
 Here are the sub commands (/dc):
+
 - _createcodefor_ (PLAYER) (CODE) (AMOUNT) - Creates a code and runs a few commands for the player.
 - _open_ (GUI) - Opens the GUI anonymously.
 - _createcode_ (CODE) - Can be anything.
 - _actions_ (ACTION) - See the raw commands/actions of the specific Action.
 - _removecode_ (CODE) - Remove your code.
 - _getItem_ (ITEMKEY) - Gets the Item anonymously.
+- _links_ **SET/REMOVE/LIST/LINK** - Set, remove, lists and check the specific action linked to the code.
 - _list_ **ACTION/CODE/GUI/ITEMS** - Basically lists all possible keys of specified object.
 - _discount_ **AMOUNT** - Put the discount in number. Automatically applies discount to ALL purchase after.
 - _reload_ - You know what this do. Reloads all the files, items, gui, config, everything.
