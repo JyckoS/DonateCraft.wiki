@@ -15,6 +15,7 @@ This is where most Information about DonateCraft is stored.
 * [Action for All](https://github.com/JyckoS/DonateCraft/wiki/Actions-Tutorial#action-for-all)
 
 ## [Commands & Permissions](https://github.com/JyckoS/DonateCraft/wiki/Commands-&-Permissions)
+## [Creating Linked Codes](https://github.com/JyckoS/DonateCraft/wiki/Creating-Linked-Codes)
 ## [Creating & Using External Files](https://github.com/JyckoS/DonateCraft/wiki/Creating-&-Using-External-Files)
 ## [Custom Heads in Items](https://github.com/JyckoS/DonateCraft/wiki/Custom-Head-In-Items)
 
